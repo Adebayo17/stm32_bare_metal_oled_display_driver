@@ -1,14 +1,11 @@
 # STM32 Bare-Metal OLED Display Driver (SSD1331)
 
-![Demo of OLED Display - Log](assets/terminal_log.png)
+![System Pin](assets/system_connected.jpg)
 
-![Demo of OLED Display](assets/demo.gif)
 
 ## 📝 Project Overview
 This project is a custom bare-metal display driver for the **Pmod OLEDrgb (SSD1331 controller)**, written entirely in C for the **STM32F103RB** microcontroller. 
 The goal of this project is to demonstrate low-level hardware control, SPI communication, and memory management without relying on external graphics libraries (like Adafruit or u8g2).
-
-![System Pin](assets/system_connected.jpg)
 
 ![Block Diagram](assets/block_diagram.png)
 
@@ -47,6 +44,13 @@ The goal of this project is to demonstrate low-level hardware control, SPI commu
 4. Connect the Nucleo-F103RB board via USB.
 5. Click **Run -> Debug** to flash the microcontroller.
 6. Open a Serial Terminal (e.g., PuTTY) on the ST-Link Virtual COM port at `115200` baud rate to see the debug logs.
+
+
+## Demo 
+
+![Demo of OLED Display - Log](assets/terminal_log.png)
+
+https://github.com/Adebayo17/stm32_bare_metal_oled_display_driver/tree/master/assets/demo.mp4
 
 ## 📂 Project Structure
 * `Core/Inc/ssd1331.h` & `Core/Src/ssd1331.c`: The core display driver.
