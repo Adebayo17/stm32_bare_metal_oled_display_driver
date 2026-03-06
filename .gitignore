@@ -1,0 +1,22 @@
+# Fichiers de compilation et binaires
+STM32_OLED_Driver/Debug/
+STM32_OLED_Driver/Release/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+.metadata/
+
+# Fichiers temporaires de CubeMX
+.mxproject
+*.bak
+
+# Fichiers de configuration de l'OS (Windows/Mac)
+.DS_Store
+Thumbs.db
+
+# Fichier drawio
+*.drawio
