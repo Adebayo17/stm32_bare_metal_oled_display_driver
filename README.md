@@ -50,7 +50,7 @@ The goal of this project is to demonstrate low-level hardware control, SPI commu
 
 ![Demo of OLED Display - Log](assets/terminal_log.png)
 
-https://github.com/Adebayo17/stm32_bare_metal_oled_display_driver/tree/master/assets/demo.mp4
+[See demo video](assets/demo.mp4)
 
 ## 📂 Project Structure
 * `Core/Inc/ssd1331.h` & `Core/Src/ssd1331.c`: The core display driver.
